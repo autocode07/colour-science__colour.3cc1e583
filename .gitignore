@@ -1,0 +1,10 @@
+*.egg-info
+*.pyc
+*.pyo
+.DS_Store
+.idea
+__pycache__
+dist
+docs/_build
+docs/colour*.rst
+references
